@@ -1,0 +1,542 @@
+{
+  "changed_offsets": {
+    "D": 1020
+  },
+  "edges": {
+    "AB": [
+      "A",
+      "B"
+    ],
+    "AD": [
+      "A",
+      "D"
+    ],
+    "BC": [
+      "B",
+      "C"
+    ],
+    "T01": [
+      "A"
+    ],
+    "T02": [
+      "AB"
+    ],
+    "T03": [
+      "D"
+    ],
+    "T04": [
+      "BC"
+    ],
+    "T05": [
+      "C"
+    ],
+    "T06": [
+      "A",
+      "C"
+    ],
+    "T07": [
+      "AB",
+      "C"
+    ],
+    "T08": [
+      "AD",
+      "B"
+    ],
+    "T09": [
+      "B"
+    ],
+    "T10": [
+      "AB",
+      "BC"
+    ]
+  },
+  "initial_offsets": {
+    "A": 140,
+    "B": -80,
+    "C": 215,
+    "D": -120
+  },
+  "jobs": {
+    "T01": {
+      "classical": {
+        "deliveries": [
+          {
+            "body": {
+              "context": "SYNERGIA-R039",
+              "id": "T01_v1",
+              "payload": {
+                "tick": 1,
+                "unit": "milliCelsius",
+                "value": 22357
+              },
+              "profile": "sensor_sample_v1"
+            },
+            "tx": "r039_T01_v1"
+          }
+        ],
+        "repeat_receipt_equal": true,
+        "reused": true,
+        "samples_read": 0
+      },
+      "input_sha256": "c1947283ef8c62f140d46d4e7ad0c9bb0ebe5c1f9485b7804ea7c37e3f85fb68",
+      "paired": {
+        "deliveries": [
+          {
+            "body": {
+              "context": "SYNERGIA-R039",
+              "id": "T01_v1",
+              "payload": {
+                "tick": 1,
+                "unit": "milliCelsius",
+                "value": 22357
+              },
+              "profile": "sensor_sample_v1"
+            },
+            "tx": "r039_T01_v1"
+          }
+        ],
+        "repeat_receipt_equal": true,
+        "reused": true,
+        "samples_read": 0
+      },
+      "seed_index": 1,
+      "stored_value": 22357
+    },
+    "T02": {
+      "classical": {
+        "deliveries": [
+          {
+            "body": {
+              "context": "SYNERGIA-R039",
+              "id": "T02_v1",
+              "payload": {
+                "tick": 2,
+                "unit": "milliCelsius",
+                "value": 22120
+              },
+              "profile": "sensor_sample_v1"
+            },
+            "tx": "r039_T02_v1"
+          }
+        ],
+        "repeat_receipt_equal": true,
+        "reused": true,
+        "samples_read": 0
+      },
+      "input_sha256": "86ca1238be0a763ccb152d47eb21cc871e4f4bd48f6e9d10643660149f9eed0d",
+      "paired": {
+        "deliveries": [
+          {
+            "body": {
+              "context": "SYNERGIA-R039",
+              "id": "T02_v1",
+              "payload": {
+                "tick": 2,
+                "unit": "milliCelsius",
+                "value": 22120
+              },
+              "profile": "sensor_sample_v1"
+            },
+            "tx": "r039_T02_v1"
+          }
+        ],
+        "repeat_receipt_equal": true,
+        "reused": true,
+        "samples_read": 0
+      },
+      "seed_index": 2,
+      "stored_value": 22120
+    },
+    "T03": {
+      "classical": {
+        "deliveries": [
+          {
+            "body": {
+              "context": "SYNERGIA-R039",
+              "id": "T03_v2",
+              "payload": {
+                "tick": 3,
+                "unit": "milliCelsius",
+                "value": 22760
+              },
+              "profile": "sensor_sample_v1"
+            },
+            "tx": "r039_T03_v2"
+          }
+        ],
+        "repeat_receipt_equal": true,
+        "reused": false,
+        "samples_read": 4096
+      },
+      "input_sha256": "e3a07adb5a0f9e7a27170831759d4c32be555773b20afb6e2ee68cf0496a8005",
+      "paired": {
+        "deliveries": [
+          {
+            "body": {
+              "context": "SYNERGIA-R039",
+              "id": "T03_v2",
+              "payload": {
+                "tick": 3,
+                "unit": "milliCelsius",
+                "value": 22760
+              },
+              "profile": "sensor_sample_v1"
+            },
+            "tx": "r039_T03_v2"
+          }
+        ],
+        "repeat_receipt_equal": true,
+        "reused": false,
+        "samples_read": 4096
+      },
+      "seed_index": 3,
+      "stored_value": 22204
+    },
+    "T04": {
+      "classical": {
+        "deliveries": [
+          {
+            "body": {
+              "context": "SYNERGIA-R039",
+              "id": "T04_v1",
+              "payload": {
+                "tick": 4,
+                "unit": "milliCelsius",
+                "value": 22244
+              },
+              "profile": "sensor_sample_v1"
+            },
+            "tx": "r039_T04_v1"
+          }
+        ],
+        "repeat_receipt_equal": true,
+        "reused": true,
+        "samples_read": 0
+      },
+      "input_sha256": "49e7a9836410468637142985679dfe1255b610223efd734db1a2497ec4f595bc",
+      "paired": {
+        "deliveries": [
+          {
+            "body": {
+              "context": "SYNERGIA-R039",
+              "id": "T04_v1",
+              "payload": {
+                "tick": 4,
+                "unit": "milliCelsius",
+                "value": 22244
+              },
+              "profile": "sensor_sample_v1"
+            },
+            "tx": "r039_T04_v1"
+          }
+        ],
+        "repeat_receipt_equal": true,
+        "reused": true,
+        "samples_read": 0
+      },
+      "seed_index": 4,
+      "stored_value": 22244
+    },
+    "T05": {
+      "classical": {
+        "deliveries": [
+          {
+            "body": {
+              "context": "SYNERGIA-R039",
+              "id": "T05_v1",
+              "payload": {
+                "tick": 5,
+                "unit": "milliCelsius",
+                "value": 22385
+              },
+              "profile": "sensor_sample_v1"
+            },
+            "tx": "r039_T05_v1"
+          }
+        ],
+        "repeat_receipt_equal": true,
+        "reused": true,
+        "samples_read": 0
+      },
+      "input_sha256": "e483d4cc90291cc12e84ded0f9ed1d22be4da85a277f52e62bc9bcdadf435648",
+      "paired": {
+        "deliveries": [
+          {
+            "body": {
+              "context": "SYNERGIA-R039",
+              "id": "T05_v1",
+              "payload": {
+                "tick": 5,
+                "unit": "milliCelsius",
+                "value": 22385
+              },
+              "profile": "sensor_sample_v1"
+            },
+            "tx": "r039_T05_v1"
+          }
+        ],
+        "repeat_receipt_equal": true,
+        "reused": true,
+        "samples_read": 0
+      },
+      "seed_index": 5,
+      "stored_value": 22385
+    },
+    "T06": {
+      "classical": {
+        "deliveries": [
+          {
+            "body": {
+              "context": "SYNERGIA-R039",
+              "id": "T06_v1",
+              "payload": {
+                "tick": 6,
+                "unit": "milliCelsius",
+                "value": 22439
+              },
+              "profile": "sensor_sample_v1"
+            },
+            "tx": "r039_T06_v1"
+          }
+        ],
+        "repeat_receipt_equal": true,
+        "reused": true,
+        "samples_read": 0
+      },
+      "input_sha256": "77a42e0ec8355c96210f63e404017f0544bdfff7b124a1efc371ffd8bc182eb3",
+      "paired": {
+        "deliveries": [
+          {
+            "body": {
+              "context": "SYNERGIA-R039",
+              "id": "T06_v1",
+              "payload": {
+                "tick": 6,
+                "unit": "milliCelsius",
+                "value": 22439
+              },
+              "profile": "sensor_sample_v1"
+            },
+            "tx": "r039_T06_v1"
+          }
+        ],
+        "repeat_receipt_equal": true,
+        "reused": true,
+        "samples_read": 0
+      },
+      "seed_index": 6,
+      "stored_value": 22439
+    },
+    "T07": {
+      "classical": {
+        "deliveries": [
+          {
+            "body": {
+              "context": "SYNERGIA-R039",
+              "id": "T07_v1",
+              "payload": {
+                "tick": 7,
+                "unit": "milliCelsius",
+                "value": 22389
+              },
+              "profile": "sensor_sample_v1"
+            },
+            "tx": "r039_T07_v1"
+          }
+        ],
+        "repeat_receipt_equal": true,
+        "reused": true,
+        "samples_read": 0
+      },
+      "input_sha256": "80edc6d525ba5e15f0188aa27dfa0fbcc7b076a430074c3ddae957bd34128095",
+      "paired": {
+        "deliveries": [
+          {
+            "body": {
+              "context": "SYNERGIA-R039",
+              "id": "T07_v1",
+              "payload": {
+                "tick": 7,
+                "unit": "milliCelsius",
+                "value": 22389
+              },
+              "profile": "sensor_sample_v1"
+            },
+            "tx": "r039_T07_v1"
+          }
+        ],
+        "repeat_receipt_equal": true,
+        "reused": true,
+        "samples_read": 0
+      },
+      "seed_index": 7,
+      "stored_value": 22389
+    },
+    "T08": {
+      "classical": {
+        "deliveries": [
+          {
+            "body": {
+              "context": "SYNERGIA-R039",
+              "id": "T08_v2",
+              "payload": {
+                "tick": 8,
+                "unit": "milliCelsius",
+                "value": 22779
+              },
+              "profile": "sensor_sample_v1"
+            },
+            "tx": "r039_T08_v2"
+          }
+        ],
+        "repeat_receipt_equal": true,
+        "reused": false,
+        "samples_read": 4096
+      },
+      "input_sha256": "435140f95efcd210b839fbc7ae8d55d5d4f129741b2bddbef2d3cc0698256976",
+      "paired": {
+        "deliveries": [
+          {
+            "body": {
+              "context": "SYNERGIA-R039",
+              "id": "T08_v2",
+              "payload": {
+                "tick": 8,
+                "unit": "milliCelsius",
+                "value": 22779
+              },
+              "profile": "sensor_sample_v1"
+            },
+            "tx": "r039_T08_v2"
+          }
+        ],
+        "repeat_receipt_equal": true,
+        "reused": false,
+        "samples_read": 4096
+      },
+      "seed_index": 8,
+      "stored_value": 22187
+    },
+    "T09": {
+      "classical": {
+        "deliveries": [
+          {
+            "body": {
+              "context": "SYNERGIA-R039",
+              "id": "T09_v1",
+              "payload": {
+                "tick": 9,
+                "unit": "milliCelsius",
+                "value": 22098
+              },
+              "profile": "sensor_sample_v1"
+            },
+            "tx": "r039_T09_v1"
+          }
+        ],
+        "repeat_receipt_equal": true,
+        "reused": true,
+        "samples_read": 0
+      },
+      "input_sha256": "d910ada71c15ae84f93637cf96138781c594fa5eec8916f4dd3064ab7dc8e29a",
+      "paired": {
+        "deliveries": [
+          {
+            "body": {
+              "context": "SYNERGIA-R039",
+              "id": "T09_v1",
+              "payload": {
+                "tick": 9,
+                "unit": "milliCelsius",
+                "value": 22098
+              },
+              "profile": "sensor_sample_v1"
+            },
+            "tx": "r039_T09_v1"
+          }
+        ],
+        "repeat_receipt_equal": true,
+        "reused": true,
+        "samples_read": 0
+      },
+      "seed_index": 9,
+      "stored_value": 22098
+    },
+    "T10": {
+      "classical": {
+        "deliveries": [
+          {
+            "body": {
+              "context": "SYNERGIA-R039",
+              "id": "T10_v1",
+              "payload": {
+                "tick": 10,
+                "unit": "milliCelsius",
+                "value": 22293
+              },
+              "profile": "sensor_sample_v1"
+            },
+            "tx": "r039_T10_v1"
+          }
+        ],
+        "repeat_receipt_equal": true,
+        "reused": true,
+        "samples_read": 0
+      },
+      "input_sha256": "437deb6928e333775b141e604fa0de3748336869fee8411eaf74cc928c115891",
+      "paired": {
+        "deliveries": [
+          {
+            "body": {
+              "context": "SYNERGIA-R039",
+              "id": "T10_v1",
+              "payload": {
+                "tick": 10,
+                "unit": "milliCelsius",
+                "value": 22293
+              },
+              "profile": "sensor_sample_v1"
+            },
+            "tx": "r039_T10_v1"
+          }
+        ],
+        "repeat_receipt_equal": true,
+        "reused": true,
+        "samples_read": 0
+      },
+      "seed_index": 10,
+      "stored_value": 22293
+    }
+  },
+  "reported_totals": {
+    "classical": {
+      "correct": true,
+      "delivered": 10,
+      "duplicates": 0,
+      "missing": 0,
+      "preserved_samples": 32768,
+      "recomputed": 2,
+      "repeat_confirmations": 10,
+      "reused": 8,
+      "samples_read_after_pause": 8192,
+      "stale_resumes": 0,
+      "unnecessary_recomputations": 0,
+      "wrong_values": 0
+    },
+    "paired": {
+      "correct": true,
+      "delivered": 10,
+      "duplicates": 0,
+      "missing": 0,
+      "preserved_samples": 32768,
+      "recomputed": 2,
+      "repeat_confirmations": 10,
+      "reused": 8,
+      "samples_read_after_pause": 8192,
+      "stale_resumes": 0,
+      "unnecessary_recomputations": 0,
+      "wrong_values": 0
+    }
+  },
+  "sample_count_per_job": 4096
+}

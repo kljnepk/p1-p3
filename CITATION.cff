@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this implementation in your research, please cite the software."
+title: "P1 + P3"
+type: software
+authors:
+  - family-names: "Wyszyński"
+    given-names: "Piotr"
+version: "0.1.0"
+keywords:
+  - checkpoint validation
+  - distributed simulation
+  - transaction recovery

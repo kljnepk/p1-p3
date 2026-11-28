@@ -1,0 +1,177 @@
+{
+  "events": [
+    {
+      "event_phase": 1,
+      "expected_q": 3,
+      "generations_after": [
+        6,
+        5
+      ],
+      "generations_before": [
+        5,
+        3
+      ],
+      "kind": "P3_NATIVE_RECONFIGURATION",
+      "live_plan_sha256": "887efda2e94baee37fe6ea369f794c14cabca671ea93f39aa146071529ba4335",
+      "profile": "sensor_sample_v1",
+      "schema": "SYNERGIA_P_R024_CHAINED_P3_TRIGGER_V1",
+      "scope": "original local P3 generation transition; not independently signed"
+    },
+    {
+      "event_phase": 2,
+      "expected_q": 2,
+      "generations_after": [
+        8,
+        7
+      ],
+      "generations_before": [
+        7,
+        6
+      ],
+      "kind": "P3_NATIVE_RECONFIGURATION",
+      "live_plan_sha256": "70cb5a39e2ff29c9f2cbed5f43dd1e10969c901effc8a25c53494b33b010edce",
+      "previous_event_epoch_sha256": "3f4b6b8513a072c3208240919dfe5b7f1901cb16a77962441512627a913a565b",
+      "profile": "sensor_sample_v1",
+      "schema": "SYNERGIA_P_R024_CHAINED_P3_TRIGGER_V1",
+      "scope": "original local P3 generation transition; not independently signed"
+    }
+  ],
+  "execution": {
+    "ledger": {
+      "DONE": 4,
+      "UNKNOWN": 1
+    },
+    "multi_dependency_dag_sha256": "00e3880db83d5170e9abe2edd98dd083572a374ac884355f7d5c4d07f902ad70",
+    "native_effects_are_new": true,
+    "native_graph_validation_runs": 6,
+    "native_p3_events": 2,
+    "native_p3_verifier_checks": 608,
+    "native_transfer_count": 4,
+    "reuses_previous_effects": false,
+    "schema": "SYNERGIA_P_R025_NATIVE_MULTI_PARENT_C09_LIKE_V1",
+    "scope": "Original P1 3 independent native source-run selections under one conditional q2 P3 effect. Not full C09, no cross-UID production enforcement.",
+    "status": "PASS_THREE_NATIVE_P1_CPS_TWO_P3_EPOCHS_GUARD_NATIVE_FOURTH_TRANSFER",
+    "three_original_p1_checkpoint_sources": 3
+  },
+  "graph": {
+    "commit_epoch_sha256": "496650b8cf03e6aba0214c7639e4870a9ad84a71e362f0c82cadd1a0b9488205",
+    "edges": [
+      [
+        "P1_INITIAL",
+        "JOIN"
+      ],
+      [
+        "P3_EVENT_1",
+        "P1_EPOCH_1"
+      ],
+      [
+        "P1_INITIAL",
+        "P1_EPOCH_1"
+      ],
+      [
+        "P1_EPOCH_1",
+        "P1_EPOCH_2"
+      ],
+      [
+        "P3_EVENT_2",
+        "P1_EPOCH_2"
+      ],
+      [
+        "P1_EPOCH_1",
+        "JOIN"
+      ],
+      [
+        "P1_EPOCH_2",
+        "JOIN"
+      ],
+      [
+        "P3_EVENT_2",
+        "JOIN"
+      ],
+      [
+        "JOIN",
+        "P3_EFFECT"
+      ]
+    ],
+    "graph_sha256": "00e3880db83d5170e9abe2edd98dd083572a374ac884355f7d5c4d07f902ad70",
+    "nodes": [
+      {
+        "id": "P1_INITIAL",
+        "type": "ORIGINAL_P1_NATIVE_CHECKPOINT",
+        "witness": {
+          "branch_id": "MESH_1/ALLOW_FAMILY",
+          "checkpoint_id": "cp-MESH_1-EA-1-71a523ae",
+          "checkpoint_sha": "3e56566398939021724e7c9c8d3fb50d99d512418ff6307e79660c8b03d406c3",
+          "class_id": "MESH_1/ALLOW_FAMILY/G3/ALLOW",
+          "profile": "sensor_sample_v1",
+          "r021_native_recovery_sha": "6370dadb11f2bc5a833b5e96286e53ca00fec06f77b65fbfd7c32ae045da8aee",
+          "revision": 2,
+          "source_id": "MESH_1-EA"
+        }
+      },
+      {
+        "epoch_sha256": "3f4b6b8513a072c3208240919dfe5b7f1901cb16a77962441512627a913a565b",
+        "event_sha256": "9bb83bf77df930e5ac9578efcc7f125864ed2005a6d05489ae6b4c36647ae743",
+        "id": "P3_EVENT_1",
+        "type": "ORIGINAL_P3_NATIVE_GENERATION_EVENT"
+      },
+      {
+        "id": "P1_EPOCH_1",
+        "type": "ORIGINAL_P1_NATIVE_RECOVERED_CHECKPOINT",
+        "witness": {
+          "branch_id": "MESH_1/ALLOW_FAMILY",
+          "checkpoint_id": "cp-MESH_1-EA-1-dcf2224c",
+          "checkpoint_sha": "1eed74642400ccb7df13fe9c09b399e29b7493bf28fa02d1ad40aed2446d8d1f",
+          "class_id": "MESH_1/ALLOW_FAMILY/G3/ALLOW",
+          "profile": "sensor_sample_v1",
+          "r021_native_recovery_sha": "5ca0fb7f63c56c4dde59ffe9cb8c58acbaaffdc162178adfe2f049961e825368",
+          "revision": 2,
+          "source_id": "MESH_1-EA"
+        }
+      },
+      {
+        "epoch_sha256": "496650b8cf03e6aba0214c7639e4870a9ad84a71e362f0c82cadd1a0b9488205",
+        "event_sha256": "36ed0b87d35e9395e378c8ab3993937ef8b2fe226fd4e044045b5874480fa67e",
+        "id": "P3_EVENT_2",
+        "type": "ORIGINAL_P3_NATIVE_GENERATION_EVENT"
+      },
+      {
+        "id": "P1_EPOCH_2",
+        "type": "ORIGINAL_P1_NATIVE_RECOVERED_CHECKPOINT",
+        "witness": {
+          "branch_id": "MESH_1/ALLOW_FAMILY",
+          "checkpoint_id": "cp-MESH_1-EA-1-2c2130e5",
+          "checkpoint_sha": "e9029884e8cdaf1f7ba517e0860af5004e66e19557d24e3aa66cb05a45e9e87a",
+          "class_id": "MESH_1/ALLOW_FAMILY/G3/ALLOW",
+          "profile": "sensor_sample_v1",
+          "r021_native_recovery_sha": "8632c66dd3b354874dc7e198cbab1c1c22e54562c22e243a11445061efd154d4",
+          "revision": 2,
+          "source_id": "MESH_1-EA"
+        }
+      },
+      {
+        "id": "JOIN",
+        "required": [
+          "P1_INITIAL",
+          "P1_EPOCH_1",
+          "P1_EPOCH_2",
+          "P3_EVENT_2"
+        ],
+        "type": "MULTI_PARENT_CAUSAL_AND"
+      },
+      {
+        "generations": [
+          8,
+          7
+        ],
+        "id": "P3_EFFECT",
+        "plan_sha256": "70cb5a39e2ff29c9f2cbed5f43dd1e10969c901effc8a25c53494b33b010edce",
+        "profile": "sensor_sample_v1",
+        "q": 2,
+        "type": "ORIGINAL_P3_NATIVE_PLAN"
+      }
+    ],
+    "schema": "SYNERGIA_P_R025_THREE_P1_TWO_P3_CAUSAL_DAG_V1",
+    "scope": "3 original P1 native checkpoint selections from independent runs, two native P3 reconfigurations; source-domain only; same UID; not full C09"
+  }
+}

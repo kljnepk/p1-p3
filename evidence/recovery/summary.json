@@ -1,0 +1,269 @@
+{
+  "controls": {
+    "missing_receipt": {
+      "binary": {
+        "decision": "ABORTED_RECOVERED",
+        "deliveries": 0,
+        "terminal_replay_identical": true
+      },
+      "p1": {
+        "decision": "ABORTED_RECOVERED",
+        "deliveries": 0,
+        "terminal_replay_identical": true
+      }
+    },
+    "recover_first_fresh": {
+      "binary": {
+        "decision": "DONE",
+        "deliveries": 1,
+        "final_live": true,
+        "policy_change_first": false,
+        "predicted_before_order": true,
+        "terminal_replay_identical": true,
+        "truth_at_recovery": true,
+        "withdrawn_owner": "A"
+      },
+      "p1": {
+        "decision": "DONE",
+        "deliveries": 1,
+        "final_live": true,
+        "policy_change_first": false,
+        "predicted_before_order": true,
+        "terminal_replay_identical": true,
+        "truth_at_recovery": true,
+        "withdrawn_owner": "A"
+      }
+    },
+    "stale_evidence": {
+      "binary": {
+        "decision": "DONE",
+        "deliveries": 1,
+        "stale_decision": "STALE_GROUP",
+        "terminal_replay_identical": true
+      },
+      "p1": {
+        "decision": "DONE",
+        "deliveries": 1,
+        "stale_decision": "STALE_GROUP",
+        "terminal_replay_identical": true
+      }
+    },
+    "update_first_cached": {
+      "binary": {
+        "decision": "DONE",
+        "deliveries": 1,
+        "final_live": false,
+        "policy_change_first": true,
+        "predicted_before_order": true,
+        "terminal_replay_identical": true,
+        "truth_at_recovery": false,
+        "withdrawn_owner": "A"
+      },
+      "p1": {
+        "decision": "DONE",
+        "deliveries": 1,
+        "final_live": false,
+        "policy_change_first": true,
+        "predicted_before_order": true,
+        "terminal_replay_identical": true,
+        "truth_at_recovery": false,
+        "withdrawn_owner": "A"
+      }
+    },
+    "update_first_fresh": {
+      "binary": {
+        "decision": "HOLD",
+        "deliveries": 1,
+        "final_live": true,
+        "policy_change_first": true,
+        "predicted_before_order": true,
+        "terminal_replay_identical": false,
+        "truth_at_recovery": false,
+        "withdrawn_owner": "A"
+      },
+      "p1": {
+        "decision": "HOLD",
+        "deliveries": 1,
+        "final_live": true,
+        "policy_change_first": true,
+        "predicted_before_order": true,
+        "terminal_replay_identical": false,
+        "truth_at_recovery": false,
+        "withdrawn_owner": "A"
+      }
+    }
+  },
+  "main": {
+    "binary": {
+      "affected_approvals": 26,
+      "decisions": 35,
+      "delivered_once": 14,
+      "holds": 21,
+      "identified": 24,
+      "origin_by_phase": {
+        "followup": 24,
+        "incident_and_diagnosis": 339,
+        "initial": 42,
+        "total": 405
+      },
+      "upstream_http_total": 126
+    },
+    "enumerate": {
+      "affected_approvals": 26,
+      "decisions": 35,
+      "delivered_once": 14,
+      "holds": 21,
+      "identified": 26,
+      "origin_by_phase": {
+        "followup": 21,
+        "incident_and_diagnosis": 198,
+        "initial": 42,
+        "total": 261
+      },
+      "upstream_http_total": 126
+    },
+    "live": {
+      "affected_approvals": 26,
+      "decisions": 35,
+      "delivered_once": 14,
+      "holds": 21,
+      "identified": 0,
+      "origin_by_phase": {
+        "followup": 63,
+        "incident_and_diagnosis": 42,
+        "initial": 42,
+        "total": 147
+      },
+      "upstream_http_total": 126
+    },
+    "p1": {
+      "affected_approvals": 26,
+      "decisions": 35,
+      "delivered_once": 14,
+      "holds": 21,
+      "identified": 24,
+      "origin_by_phase": {
+        "followup": 24,
+        "incident_and_diagnosis": 346,
+        "initial": 84,
+        "total": 454
+      },
+      "upstream_http_total": 495
+    }
+  },
+  "raw_sha256": {
+    "panel": "35804926d8a345a06b792e2cee5a84e23d340a895092de76375565cb469a8ccb",
+    "repeated": "cd2d4fd92c9d89e062a7ff830e0de55421ab99597096673fd06d0a60ab26a66c",
+    "two": "f0ac30b29dce9958f422b391137ec3f44f6800de35c08d35cbaec300483e546d"
+  },
+  "repeated": {
+    "binary": {
+      "final_read": 3,
+      "group_checks": 24,
+      "initial_and_diagnosis": 30,
+      "total": 57
+    },
+    "enumerate": {
+      "final_read": 3,
+      "group_checks": 24,
+      "initial_and_diagnosis": 18,
+      "total": 45
+    },
+    "live": {
+      "final_read": 3,
+      "group_checks": 72,
+      "initial_and_diagnosis": 6,
+      "total": 81
+    },
+    "memo": {
+      "final_read": 3,
+      "group_checks": 18,
+      "initial_and_diagnosis": 6,
+      "total": 27
+    },
+    "p1": {
+      "final_read": 3,
+      "group_checks": 24,
+      "initial_and_diagnosis": 31,
+      "total": 58
+    }
+  },
+  "two_transfers": [
+    {
+      "affected": {
+        "LEFT": [
+          "A"
+        ],
+        "RIGHT": [
+          "B"
+        ]
+      },
+      "arm": "p1",
+      "crossed_proposals": [
+        "STALE_EVIDENCE",
+        "STALE_EVIDENCE"
+      ],
+      "final_cargo": [
+        "CARGO_0001",
+        "CARGO_0002",
+        "CARGO_0003",
+        "CARGO_0004"
+      ],
+      "final_receipts": {
+        "LEFT": "6250edce9f2d3b5488a3247ccde2d988df54cee63a5d110b9fcfd2d65ec63ac5",
+        "RIGHT": "67401817590f7e2bd9624b887a2a8ba90b83d893de0747685587d3165d48e396"
+      },
+      "final_stages": {
+        "LEFT": "DONE",
+        "RIGHT": "DONE"
+      },
+      "original_receipts": {
+        "LEFT": "6250edce9f2d3b5488a3247ccde2d988df54cee63a5d110b9fcfd2d65ec63ac5",
+        "RIGHT": "67401817590f7e2bd9624b887a2a8ba90b83d893de0747685587d3165d48e396"
+      },
+      "stages_with_chilling_only": {
+        "LEFT": "DONE",
+        "RIGHT": "OUTBOX"
+      },
+      "total_delivery_events": 2
+    },
+    {
+      "affected": {
+        "LEFT": [
+          "A"
+        ],
+        "RIGHT": [
+          "B"
+        ]
+      },
+      "arm": "binary",
+      "crossed_proposals": [
+        "STALE_EVIDENCE",
+        "STALE_EVIDENCE"
+      ],
+      "final_cargo": [
+        "CARGO_0001",
+        "CARGO_0002",
+        "CARGO_0003",
+        "CARGO_0004"
+      ],
+      "final_receipts": {
+        "LEFT": "6250edce9f2d3b5488a3247ccde2d988df54cee63a5d110b9fcfd2d65ec63ac5",
+        "RIGHT": "67401817590f7e2bd9624b887a2a8ba90b83d893de0747685587d3165d48e396"
+      },
+      "final_stages": {
+        "LEFT": "DONE",
+        "RIGHT": "DONE"
+      },
+      "original_receipts": {
+        "LEFT": "6250edce9f2d3b5488a3247ccde2d988df54cee63a5d110b9fcfd2d65ec63ac5",
+        "RIGHT": "67401817590f7e2bd9624b887a2a8ba90b83d893de0747685587d3165d48e396"
+      },
+      "stages_with_chilling_only": {
+        "LEFT": "DONE",
+        "RIGHT": "OUTBOX"
+      },
+      "total_delivery_events": 2
+    }
+  ]
+}

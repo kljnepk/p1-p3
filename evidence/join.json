@@ -1,0 +1,38 @@
+{
+  "all_current": {
+    "all_checkpoints_current": true,
+    "checkpoints": 3,
+    "declared_version_check": true,
+    "delivered_units": 2,
+    "latest_checkpoint_current": true,
+    "receiver_generations": [
+      1,
+      2,
+      3
+    ]
+  },
+  "first_withdrawn": {
+    "all_checkpoints_current": false,
+    "checkpoints": 3,
+    "declared_version_check": false,
+    "delivered_units": 0,
+    "latest_checkpoint_current": true,
+    "receiver_generations": [
+      1,
+      2,
+      3
+    ]
+  },
+  "second_withdrawn": {
+    "all_checkpoints_current": false,
+    "checkpoints": 3,
+    "declared_version_check": false,
+    "delivered_units": 0,
+    "latest_checkpoint_current": true,
+    "receiver_generations": [
+      1,
+      2,
+      3
+    ]
+  }
+}

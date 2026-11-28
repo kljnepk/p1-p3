@@ -1,0 +1,80 @@
+{
+  "rows": [
+    {
+      "affected": {
+        "LEFT": [
+          "A"
+        ],
+        "RIGHT": [
+          "B"
+        ]
+      },
+      "arm": "p1",
+      "crossed_proposals": [
+        "STALE_EVIDENCE",
+        "STALE_EVIDENCE"
+      ],
+      "final_cargo": [
+        "CARGO_0001",
+        "CARGO_0002",
+        "CARGO_0003",
+        "CARGO_0004"
+      ],
+      "final_receipts": {
+        "LEFT": "6250edce9f2d3b5488a3247ccde2d988df54cee63a5d110b9fcfd2d65ec63ac5",
+        "RIGHT": "67401817590f7e2bd9624b887a2a8ba90b83d893de0747685587d3165d48e396"
+      },
+      "final_stages": {
+        "LEFT": "DONE",
+        "RIGHT": "DONE"
+      },
+      "original_receipts": {
+        "LEFT": "6250edce9f2d3b5488a3247ccde2d988df54cee63a5d110b9fcfd2d65ec63ac5",
+        "RIGHT": "67401817590f7e2bd9624b887a2a8ba90b83d893de0747685587d3165d48e396"
+      },
+      "stages_with_chilling_only": {
+        "LEFT": "DONE",
+        "RIGHT": "OUTBOX"
+      },
+      "total_delivery_events": 2
+    },
+    {
+      "affected": {
+        "LEFT": [
+          "A"
+        ],
+        "RIGHT": [
+          "B"
+        ]
+      },
+      "arm": "binary",
+      "crossed_proposals": [
+        "STALE_EVIDENCE",
+        "STALE_EVIDENCE"
+      ],
+      "final_cargo": [
+        "CARGO_0001",
+        "CARGO_0002",
+        "CARGO_0003",
+        "CARGO_0004"
+      ],
+      "final_receipts": {
+        "LEFT": "6250edce9f2d3b5488a3247ccde2d988df54cee63a5d110b9fcfd2d65ec63ac5",
+        "RIGHT": "67401817590f7e2bd9624b887a2a8ba90b83d893de0747685587d3165d48e396"
+      },
+      "final_stages": {
+        "LEFT": "DONE",
+        "RIGHT": "DONE"
+      },
+      "original_receipts": {
+        "LEFT": "6250edce9f2d3b5488a3247ccde2d988df54cee63a5d110b9fcfd2d65ec63ac5",
+        "RIGHT": "67401817590f7e2bd9624b887a2a8ba90b83d893de0747685587d3165d48e396"
+      },
+      "stages_with_chilling_only": {
+        "LEFT": "DONE",
+        "RIGHT": "OUTBOX"
+      },
+      "total_delivery_events": 2
+    }
+  ]
+}

@@ -1,0 +1,3177 @@
+{
+  "rows": [
+    {
+      "arm": "p1",
+      "case": "F01",
+      "final_read": {
+        "origin": 3
+      },
+      "final_receipt_sha256": "e53a46e649a91f62342d16851f0e33ea178817ab8c0a8b0fc3242746b1fecef9",
+      "group_checks": {
+        "context": 48,
+        "normalize": 48,
+        "origin": 24,
+        "prepare": 48
+      },
+      "independent_reference_calls_excluded": {
+        "context": 72,
+        "normalize": 72,
+        "origin": 72,
+        "prepare": 72
+      },
+      "initial_and_diagnosis": {
+        "context": 9,
+        "normalize": 9,
+        "origin": 31,
+        "prepare": 9
+      },
+      "observations": [
+        {
+          "answers": {
+            "A": "DENY",
+            "B": "DENY",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "DENY",
+            "B": "DENY",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              0,
+              0,
+              0
+            ],
+            "generation": 3,
+            "group_id": "grp_9d93c4b56b542e053f7f2dbc",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_95a3821f06a23e686057cb7ec54d1df8"
+          },
+          "origin_calls_so_far": 32
+        },
+        {
+          "answers": {
+            "A": "DENY",
+            "B": "DENY",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "DENY",
+            "B": "DENY",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              0,
+              0,
+              1
+            ],
+            "generation": 4,
+            "group_id": "grp_df68141984bbcf1178e66a19",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_163a46bb048a04276128ee234659e160"
+          },
+          "origin_calls_so_far": 33
+        },
+        {
+          "answers": {
+            "A": "DENY",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "DENY",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              0,
+              1,
+              0
+            ],
+            "generation": 5,
+            "group_id": "grp_2c7b8cbc042ec63d2ab5eef7",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_1fb541ad421a6e872ccbd52befd566f9"
+          },
+          "origin_calls_so_far": 34
+        },
+        {
+          "answers": {
+            "A": "DENY",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "DENY",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              0,
+              1,
+              1
+            ],
+            "generation": 6,
+            "group_id": "grp_dbcb711f678b8f22fe8cf81c",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_dd72a2b1e015e7de11bf63ec3a5ae309"
+          },
+          "origin_calls_so_far": 35
+        },
+        {
+          "answers": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              1,
+              0,
+              0
+            ],
+            "generation": 7,
+            "group_id": "grp_ee4b52b3bbdd8b9b84db62c4",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_4f8008e78e3af865c804ad67d65b833d"
+          },
+          "origin_calls_so_far": 36
+        },
+        {
+          "answers": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              1,
+              0,
+              1
+            ],
+            "generation": 8,
+            "group_id": "grp_5166ee3081cc384b07024a8c",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_0629c914531436cfcb01e4a96ec928af"
+          },
+          "origin_calls_so_far": 37
+        },
+        {
+          "answers": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              1,
+              1,
+              0
+            ],
+            "generation": 9,
+            "group_id": "grp_1d81bd77cbaa924b87048ac6",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_2b1a35b7145c1a516e04e584b36a9a9f"
+          },
+          "origin_calls_so_far": 38
+        },
+        {
+          "answers": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              1,
+              1,
+              1
+            ],
+            "generation": 10,
+            "group_id": "grp_e85e1f34c92c61bc7a129d8a",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_414fea204f8c85156d361bf1d7eb81f4"
+          },
+          "origin_calls_so_far": 39
+        },
+        {
+          "answers": {
+            "A": "DENY",
+            "B": "DENY",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "DENY",
+            "B": "DENY",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              0,
+              0,
+              0
+            ],
+            "generation": 11,
+            "group_id": "grp_9d93c4b56b542e053f7f2dbc",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_3ec064d8cef133d847e505d52e1ce23a"
+          },
+          "origin_calls_so_far": 40
+        },
+        {
+          "answers": {
+            "A": "DENY",
+            "B": "DENY",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "DENY",
+            "B": "DENY",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              0,
+              0,
+              1
+            ],
+            "generation": 12,
+            "group_id": "grp_df68141984bbcf1178e66a19",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_2889302bf9ca28cb165b9ecb81e71983"
+          },
+          "origin_calls_so_far": 41
+        },
+        {
+          "answers": {
+            "A": "DENY",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "DENY",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              0,
+              1,
+              0
+            ],
+            "generation": 13,
+            "group_id": "grp_2c7b8cbc042ec63d2ab5eef7",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_8a8e997867f63fef63e3973dc4eec26d"
+          },
+          "origin_calls_so_far": 42
+        },
+        {
+          "answers": {
+            "A": "DENY",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "DENY",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              0,
+              1,
+              1
+            ],
+            "generation": 14,
+            "group_id": "grp_dbcb711f678b8f22fe8cf81c",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_32b5cdc19774f093a2fbcd66606ce62a"
+          },
+          "origin_calls_so_far": 43
+        },
+        {
+          "answers": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              1,
+              0,
+              0
+            ],
+            "generation": 15,
+            "group_id": "grp_ee4b52b3bbdd8b9b84db62c4",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_9142b555fd7d3157d1f2efa49e33da8a"
+          },
+          "origin_calls_so_far": 44
+        },
+        {
+          "answers": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              1,
+              0,
+              1
+            ],
+            "generation": 16,
+            "group_id": "grp_5166ee3081cc384b07024a8c",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_802d256966411d23d894a510f5e77287"
+          },
+          "origin_calls_so_far": 45
+        },
+        {
+          "answers": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              1,
+              1,
+              0
+            ],
+            "generation": 17,
+            "group_id": "grp_1d81bd77cbaa924b87048ac6",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_5b07e3ad8128e9939e0bef907843f985"
+          },
+          "origin_calls_so_far": 46
+        },
+        {
+          "answers": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              1,
+              1,
+              1
+            ],
+            "generation": 18,
+            "group_id": "grp_e85e1f34c92c61bc7a129d8a",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_599cb242b976bcb58f6cd69413bf8c98"
+          },
+          "origin_calls_so_far": 47
+        },
+        {
+          "answers": {
+            "A": "DENY",
+            "B": "DENY",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "DENY",
+            "B": "DENY",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              0,
+              0,
+              0
+            ],
+            "generation": 19,
+            "group_id": "grp_9d93c4b56b542e053f7f2dbc",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_edee2a381e143483b5067f84941e3cb6"
+          },
+          "origin_calls_so_far": 48
+        },
+        {
+          "answers": {
+            "A": "DENY",
+            "B": "DENY",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "DENY",
+            "B": "DENY",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              0,
+              0,
+              1
+            ],
+            "generation": 20,
+            "group_id": "grp_df68141984bbcf1178e66a19",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_3cd146148818d83375fd949eee8bbbfc"
+          },
+          "origin_calls_so_far": 49
+        },
+        {
+          "answers": {
+            "A": "DENY",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "DENY",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              0,
+              1,
+              0
+            ],
+            "generation": 21,
+            "group_id": "grp_2c7b8cbc042ec63d2ab5eef7",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_19a1ffa58a69ee1ee88344f757f32fd9"
+          },
+          "origin_calls_so_far": 50
+        },
+        {
+          "answers": {
+            "A": "DENY",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "DENY",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              0,
+              1,
+              1
+            ],
+            "generation": 22,
+            "group_id": "grp_dbcb711f678b8f22fe8cf81c",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_9ffe0e5795a3805d5fa6f9dde99efd16"
+          },
+          "origin_calls_so_far": 51
+        },
+        {
+          "answers": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              1,
+              0,
+              0
+            ],
+            "generation": 23,
+            "group_id": "grp_ee4b52b3bbdd8b9b84db62c4",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_dbc3cb0b619b7bb92eead138de02ea36"
+          },
+          "origin_calls_so_far": 52
+        },
+        {
+          "answers": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              1,
+              0,
+              1
+            ],
+            "generation": 24,
+            "group_id": "grp_5166ee3081cc384b07024a8c",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_fe59d80035ef0a72c50629cbc4c77316"
+          },
+          "origin_calls_so_far": 53
+        },
+        {
+          "answers": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              1,
+              1,
+              0
+            ],
+            "generation": 25,
+            "group_id": "grp_1d81bd77cbaa924b87048ac6",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_3746eb911997acd0703beb496f04dfe7"
+          },
+          "origin_calls_so_far": 54
+        },
+        {
+          "answers": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              1,
+              1,
+              1
+            ],
+            "generation": 26,
+            "group_id": "grp_e85e1f34c92c61bc7a129d8a",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_1ba6f01bd30cc2c5ac0dab33d78f05b2"
+          },
+          "origin_calls_so_far": 55
+        }
+      ],
+      "original_receipt_sha256": "e53a46e649a91f62342d16851f0e33ea178817ab8c0a8b0fc3242746b1fecef9",
+      "receiver_deliveries": 1,
+      "total": {
+        "context": 57,
+        "normalize": 57,
+        "origin": 58,
+        "prepare": 57
+      },
+      "transaction": "ORIGINAL"
+    },
+    {
+      "arm": "binary",
+      "case": "F01",
+      "final_read": {
+        "origin": 3
+      },
+      "final_receipt_sha256": "e53a46e649a91f62342d16851f0e33ea178817ab8c0a8b0fc3242746b1fecef9",
+      "group_checks": {
+        "origin": 24
+      },
+      "independent_reference_calls_excluded": {
+        "context": 72,
+        "normalize": 72,
+        "origin": 72,
+        "prepare": 72
+      },
+      "initial_and_diagnosis": {
+        "context": 3,
+        "normalize": 3,
+        "origin": 30,
+        "prepare": 3
+      },
+      "observations": [
+        {
+          "answers": {
+            "A": "DENY",
+            "B": "DENY",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "DENY",
+            "B": "DENY",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              0,
+              0,
+              0
+            ],
+            "generation": 3,
+            "group_id": "grp_9d93c4b56b542e053f7f2dbc",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_95a3821f06a23e686057cb7ec54d1df8"
+          },
+          "origin_calls_so_far": 31
+        },
+        {
+          "answers": {
+            "A": "DENY",
+            "B": "DENY",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "DENY",
+            "B": "DENY",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              0,
+              0,
+              1
+            ],
+            "generation": 4,
+            "group_id": "grp_df68141984bbcf1178e66a19",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_163a46bb048a04276128ee234659e160"
+          },
+          "origin_calls_so_far": 32
+        },
+        {
+          "answers": {
+            "A": "DENY",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "DENY",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              0,
+              1,
+              0
+            ],
+            "generation": 5,
+            "group_id": "grp_2c7b8cbc042ec63d2ab5eef7",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_1fb541ad421a6e872ccbd52befd566f9"
+          },
+          "origin_calls_so_far": 33
+        },
+        {
+          "answers": {
+            "A": "DENY",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "DENY",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              0,
+              1,
+              1
+            ],
+            "generation": 6,
+            "group_id": "grp_dbcb711f678b8f22fe8cf81c",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_dd72a2b1e015e7de11bf63ec3a5ae309"
+          },
+          "origin_calls_so_far": 34
+        },
+        {
+          "answers": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              1,
+              0,
+              0
+            ],
+            "generation": 7,
+            "group_id": "grp_ee4b52b3bbdd8b9b84db62c4",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_4f8008e78e3af865c804ad67d65b833d"
+          },
+          "origin_calls_so_far": 35
+        },
+        {
+          "answers": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              1,
+              0,
+              1
+            ],
+            "generation": 8,
+            "group_id": "grp_5166ee3081cc384b07024a8c",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_0629c914531436cfcb01e4a96ec928af"
+          },
+          "origin_calls_so_far": 36
+        },
+        {
+          "answers": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              1,
+              1,
+              0
+            ],
+            "generation": 9,
+            "group_id": "grp_1d81bd77cbaa924b87048ac6",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_2b1a35b7145c1a516e04e584b36a9a9f"
+          },
+          "origin_calls_so_far": 37
+        },
+        {
+          "answers": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              1,
+              1,
+              1
+            ],
+            "generation": 10,
+            "group_id": "grp_e85e1f34c92c61bc7a129d8a",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_414fea204f8c85156d361bf1d7eb81f4"
+          },
+          "origin_calls_so_far": 38
+        },
+        {
+          "answers": {
+            "A": "DENY",
+            "B": "DENY",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "DENY",
+            "B": "DENY",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              0,
+              0,
+              0
+            ],
+            "generation": 11,
+            "group_id": "grp_9d93c4b56b542e053f7f2dbc",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_3ec064d8cef133d847e505d52e1ce23a"
+          },
+          "origin_calls_so_far": 39
+        },
+        {
+          "answers": {
+            "A": "DENY",
+            "B": "DENY",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "DENY",
+            "B": "DENY",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              0,
+              0,
+              1
+            ],
+            "generation": 12,
+            "group_id": "grp_df68141984bbcf1178e66a19",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_2889302bf9ca28cb165b9ecb81e71983"
+          },
+          "origin_calls_so_far": 40
+        },
+        {
+          "answers": {
+            "A": "DENY",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "DENY",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              0,
+              1,
+              0
+            ],
+            "generation": 13,
+            "group_id": "grp_2c7b8cbc042ec63d2ab5eef7",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_8a8e997867f63fef63e3973dc4eec26d"
+          },
+          "origin_calls_so_far": 41
+        },
+        {
+          "answers": {
+            "A": "DENY",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "DENY",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              0,
+              1,
+              1
+            ],
+            "generation": 14,
+            "group_id": "grp_dbcb711f678b8f22fe8cf81c",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_32b5cdc19774f093a2fbcd66606ce62a"
+          },
+          "origin_calls_so_far": 42
+        },
+        {
+          "answers": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              1,
+              0,
+              0
+            ],
+            "generation": 15,
+            "group_id": "grp_ee4b52b3bbdd8b9b84db62c4",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_9142b555fd7d3157d1f2efa49e33da8a"
+          },
+          "origin_calls_so_far": 43
+        },
+        {
+          "answers": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              1,
+              0,
+              1
+            ],
+            "generation": 16,
+            "group_id": "grp_5166ee3081cc384b07024a8c",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_802d256966411d23d894a510f5e77287"
+          },
+          "origin_calls_so_far": 44
+        },
+        {
+          "answers": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              1,
+              1,
+              0
+            ],
+            "generation": 17,
+            "group_id": "grp_1d81bd77cbaa924b87048ac6",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_5b07e3ad8128e9939e0bef907843f985"
+          },
+          "origin_calls_so_far": 45
+        },
+        {
+          "answers": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              1,
+              1,
+              1
+            ],
+            "generation": 18,
+            "group_id": "grp_e85e1f34c92c61bc7a129d8a",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_599cb242b976bcb58f6cd69413bf8c98"
+          },
+          "origin_calls_so_far": 46
+        },
+        {
+          "answers": {
+            "A": "DENY",
+            "B": "DENY",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "DENY",
+            "B": "DENY",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              0,
+              0,
+              0
+            ],
+            "generation": 19,
+            "group_id": "grp_9d93c4b56b542e053f7f2dbc",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_edee2a381e143483b5067f84941e3cb6"
+          },
+          "origin_calls_so_far": 47
+        },
+        {
+          "answers": {
+            "A": "DENY",
+            "B": "DENY",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "DENY",
+            "B": "DENY",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              0,
+              0,
+              1
+            ],
+            "generation": 20,
+            "group_id": "grp_df68141984bbcf1178e66a19",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_3cd146148818d83375fd949eee8bbbfc"
+          },
+          "origin_calls_so_far": 48
+        },
+        {
+          "answers": {
+            "A": "DENY",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "DENY",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              0,
+              1,
+              0
+            ],
+            "generation": 21,
+            "group_id": "grp_2c7b8cbc042ec63d2ab5eef7",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_19a1ffa58a69ee1ee88344f757f32fd9"
+          },
+          "origin_calls_so_far": 49
+        },
+        {
+          "answers": {
+            "A": "DENY",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "DENY",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              0,
+              1,
+              1
+            ],
+            "generation": 22,
+            "group_id": "grp_dbcb711f678b8f22fe8cf81c",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_9ffe0e5795a3805d5fa6f9dde99efd16"
+          },
+          "origin_calls_so_far": 50
+        },
+        {
+          "answers": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              1,
+              0,
+              0
+            ],
+            "generation": 23,
+            "group_id": "grp_ee4b52b3bbdd8b9b84db62c4",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_dbc3cb0b619b7bb92eead138de02ea36"
+          },
+          "origin_calls_so_far": 51
+        },
+        {
+          "answers": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              1,
+              0,
+              1
+            ],
+            "generation": 24,
+            "group_id": "grp_5166ee3081cc384b07024a8c",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_fe59d80035ef0a72c50629cbc4c77316"
+          },
+          "origin_calls_so_far": 52
+        },
+        {
+          "answers": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              1,
+              1,
+              0
+            ],
+            "generation": 25,
+            "group_id": "grp_1d81bd77cbaa924b87048ac6",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_3746eb911997acd0703beb496f04dfe7"
+          },
+          "origin_calls_so_far": 53
+        },
+        {
+          "answers": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              1,
+              1,
+              1
+            ],
+            "generation": 26,
+            "group_id": "grp_e85e1f34c92c61bc7a129d8a",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_1ba6f01bd30cc2c5ac0dab33d78f05b2"
+          },
+          "origin_calls_so_far": 54
+        }
+      ],
+      "original_receipt_sha256": "e53a46e649a91f62342d16851f0e33ea178817ab8c0a8b0fc3242746b1fecef9",
+      "receiver_deliveries": 1,
+      "total": {
+        "context": 3,
+        "normalize": 3,
+        "origin": 57,
+        "prepare": 3
+      },
+      "transaction": "ORIGINAL"
+    },
+    {
+      "arm": "enumerate",
+      "case": "F01",
+      "final_read": {
+        "origin": 3
+      },
+      "final_receipt_sha256": "e53a46e649a91f62342d16851f0e33ea178817ab8c0a8b0fc3242746b1fecef9",
+      "group_checks": {
+        "origin": 24
+      },
+      "independent_reference_calls_excluded": {
+        "context": 72,
+        "normalize": 72,
+        "origin": 72,
+        "prepare": 72
+      },
+      "initial_and_diagnosis": {
+        "context": 3,
+        "normalize": 3,
+        "origin": 18,
+        "prepare": 3
+      },
+      "observations": [
+        {
+          "answers": {
+            "A": "DENY",
+            "B": "DENY",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "DENY",
+            "B": "DENY",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              0,
+              0,
+              0
+            ],
+            "generation": 3,
+            "group_id": "grp_9d93c4b56b542e053f7f2dbc",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_95a3821f06a23e686057cb7ec54d1df8"
+          },
+          "origin_calls_so_far": 19
+        },
+        {
+          "answers": {
+            "A": "DENY",
+            "B": "DENY",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "DENY",
+            "B": "DENY",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              0,
+              0,
+              1
+            ],
+            "generation": 4,
+            "group_id": "grp_df68141984bbcf1178e66a19",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_163a46bb048a04276128ee234659e160"
+          },
+          "origin_calls_so_far": 20
+        },
+        {
+          "answers": {
+            "A": "DENY",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "DENY",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              0,
+              1,
+              0
+            ],
+            "generation": 5,
+            "group_id": "grp_2c7b8cbc042ec63d2ab5eef7",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_1fb541ad421a6e872ccbd52befd566f9"
+          },
+          "origin_calls_so_far": 21
+        },
+        {
+          "answers": {
+            "A": "DENY",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "DENY",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              0,
+              1,
+              1
+            ],
+            "generation": 6,
+            "group_id": "grp_dbcb711f678b8f22fe8cf81c",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_dd72a2b1e015e7de11bf63ec3a5ae309"
+          },
+          "origin_calls_so_far": 22
+        },
+        {
+          "answers": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              1,
+              0,
+              0
+            ],
+            "generation": 7,
+            "group_id": "grp_ee4b52b3bbdd8b9b84db62c4",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_4f8008e78e3af865c804ad67d65b833d"
+          },
+          "origin_calls_so_far": 23
+        },
+        {
+          "answers": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              1,
+              0,
+              1
+            ],
+            "generation": 8,
+            "group_id": "grp_5166ee3081cc384b07024a8c",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_0629c914531436cfcb01e4a96ec928af"
+          },
+          "origin_calls_so_far": 24
+        },
+        {
+          "answers": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              1,
+              1,
+              0
+            ],
+            "generation": 9,
+            "group_id": "grp_1d81bd77cbaa924b87048ac6",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_2b1a35b7145c1a516e04e584b36a9a9f"
+          },
+          "origin_calls_so_far": 25
+        },
+        {
+          "answers": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              1,
+              1,
+              1
+            ],
+            "generation": 10,
+            "group_id": "grp_e85e1f34c92c61bc7a129d8a",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_414fea204f8c85156d361bf1d7eb81f4"
+          },
+          "origin_calls_so_far": 26
+        },
+        {
+          "answers": {
+            "A": "DENY",
+            "B": "DENY",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "DENY",
+            "B": "DENY",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              0,
+              0,
+              0
+            ],
+            "generation": 11,
+            "group_id": "grp_9d93c4b56b542e053f7f2dbc",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_3ec064d8cef133d847e505d52e1ce23a"
+          },
+          "origin_calls_so_far": 27
+        },
+        {
+          "answers": {
+            "A": "DENY",
+            "B": "DENY",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "DENY",
+            "B": "DENY",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              0,
+              0,
+              1
+            ],
+            "generation": 12,
+            "group_id": "grp_df68141984bbcf1178e66a19",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_2889302bf9ca28cb165b9ecb81e71983"
+          },
+          "origin_calls_so_far": 28
+        },
+        {
+          "answers": {
+            "A": "DENY",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "DENY",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              0,
+              1,
+              0
+            ],
+            "generation": 13,
+            "group_id": "grp_2c7b8cbc042ec63d2ab5eef7",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_8a8e997867f63fef63e3973dc4eec26d"
+          },
+          "origin_calls_so_far": 29
+        },
+        {
+          "answers": {
+            "A": "DENY",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "DENY",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              0,
+              1,
+              1
+            ],
+            "generation": 14,
+            "group_id": "grp_dbcb711f678b8f22fe8cf81c",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_32b5cdc19774f093a2fbcd66606ce62a"
+          },
+          "origin_calls_so_far": 30
+        },
+        {
+          "answers": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              1,
+              0,
+              0
+            ],
+            "generation": 15,
+            "group_id": "grp_ee4b52b3bbdd8b9b84db62c4",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_9142b555fd7d3157d1f2efa49e33da8a"
+          },
+          "origin_calls_so_far": 31
+        },
+        {
+          "answers": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              1,
+              0,
+              1
+            ],
+            "generation": 16,
+            "group_id": "grp_5166ee3081cc384b07024a8c",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_802d256966411d23d894a510f5e77287"
+          },
+          "origin_calls_so_far": 32
+        },
+        {
+          "answers": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              1,
+              1,
+              0
+            ],
+            "generation": 17,
+            "group_id": "grp_1d81bd77cbaa924b87048ac6",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_5b07e3ad8128e9939e0bef907843f985"
+          },
+          "origin_calls_so_far": 33
+        },
+        {
+          "answers": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              1,
+              1,
+              1
+            ],
+            "generation": 18,
+            "group_id": "grp_e85e1f34c92c61bc7a129d8a",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_599cb242b976bcb58f6cd69413bf8c98"
+          },
+          "origin_calls_so_far": 34
+        },
+        {
+          "answers": {
+            "A": "DENY",
+            "B": "DENY",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "DENY",
+            "B": "DENY",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              0,
+              0,
+              0
+            ],
+            "generation": 19,
+            "group_id": "grp_9d93c4b56b542e053f7f2dbc",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_edee2a381e143483b5067f84941e3cb6"
+          },
+          "origin_calls_so_far": 35
+        },
+        {
+          "answers": {
+            "A": "DENY",
+            "B": "DENY",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "DENY",
+            "B": "DENY",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              0,
+              0,
+              1
+            ],
+            "generation": 20,
+            "group_id": "grp_df68141984bbcf1178e66a19",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_3cd146148818d83375fd949eee8bbbfc"
+          },
+          "origin_calls_so_far": 36
+        },
+        {
+          "answers": {
+            "A": "DENY",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "DENY",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              0,
+              1,
+              0
+            ],
+            "generation": 21,
+            "group_id": "grp_2c7b8cbc042ec63d2ab5eef7",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_19a1ffa58a69ee1ee88344f757f32fd9"
+          },
+          "origin_calls_so_far": 37
+        },
+        {
+          "answers": {
+            "A": "DENY",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "DENY",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              0,
+              1,
+              1
+            ],
+            "generation": 22,
+            "group_id": "grp_dbcb711f678b8f22fe8cf81c",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_9ffe0e5795a3805d5fa6f9dde99efd16"
+          },
+          "origin_calls_so_far": 38
+        },
+        {
+          "answers": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              1,
+              0,
+              0
+            ],
+            "generation": 23,
+            "group_id": "grp_ee4b52b3bbdd8b9b84db62c4",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_dbc3cb0b619b7bb92eead138de02ea36"
+          },
+          "origin_calls_so_far": 39
+        },
+        {
+          "answers": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              1,
+              0,
+              1
+            ],
+            "generation": 24,
+            "group_id": "grp_5166ee3081cc384b07024a8c",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_fe59d80035ef0a72c50629cbc4c77316"
+          },
+          "origin_calls_so_far": 40
+        },
+        {
+          "answers": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              1,
+              1,
+              0
+            ],
+            "generation": 25,
+            "group_id": "grp_1d81bd77cbaa924b87048ac6",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_3746eb911997acd0703beb496f04dfe7"
+          },
+          "origin_calls_so_far": 41
+        },
+        {
+          "answers": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              1,
+              1,
+              1
+            ],
+            "generation": 26,
+            "group_id": "grp_e85e1f34c92c61bc7a129d8a",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_1ba6f01bd30cc2c5ac0dab33d78f05b2"
+          },
+          "origin_calls_so_far": 42
+        }
+      ],
+      "original_receipt_sha256": "e53a46e649a91f62342d16851f0e33ea178817ab8c0a8b0fc3242746b1fecef9",
+      "receiver_deliveries": 1,
+      "total": {
+        "context": 3,
+        "normalize": 3,
+        "origin": 45,
+        "prepare": 3
+      },
+      "transaction": "ORIGINAL"
+    },
+    {
+      "arm": "live",
+      "case": "F01",
+      "final_read": {
+        "origin": 3
+      },
+      "final_receipt_sha256": "e53a46e649a91f62342d16851f0e33ea178817ab8c0a8b0fc3242746b1fecef9",
+      "group_checks": {
+        "origin": 72
+      },
+      "independent_reference_calls_excluded": {
+        "context": 72,
+        "normalize": 72,
+        "origin": 72,
+        "prepare": 72
+      },
+      "initial_and_diagnosis": {
+        "context": 3,
+        "normalize": 3,
+        "origin": 6,
+        "prepare": 3
+      },
+      "observations": [
+        {
+          "answers": {
+            "A": "DENY",
+            "B": "DENY",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "DENY",
+            "B": "DENY",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              0,
+              0,
+              0
+            ],
+            "generation": 3,
+            "group_id": "grp_9d93c4b56b542e053f7f2dbc",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_95a3821f06a23e686057cb7ec54d1df8"
+          },
+          "origin_calls_so_far": 9
+        },
+        {
+          "answers": {
+            "A": "DENY",
+            "B": "DENY",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "DENY",
+            "B": "DENY",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              0,
+              0,
+              1
+            ],
+            "generation": 4,
+            "group_id": "grp_df68141984bbcf1178e66a19",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_163a46bb048a04276128ee234659e160"
+          },
+          "origin_calls_so_far": 12
+        },
+        {
+          "answers": {
+            "A": "DENY",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "DENY",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              0,
+              1,
+              0
+            ],
+            "generation": 5,
+            "group_id": "grp_2c7b8cbc042ec63d2ab5eef7",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_1fb541ad421a6e872ccbd52befd566f9"
+          },
+          "origin_calls_so_far": 15
+        },
+        {
+          "answers": {
+            "A": "DENY",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "DENY",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              0,
+              1,
+              1
+            ],
+            "generation": 6,
+            "group_id": "grp_dbcb711f678b8f22fe8cf81c",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_dd72a2b1e015e7de11bf63ec3a5ae309"
+          },
+          "origin_calls_so_far": 18
+        },
+        {
+          "answers": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              1,
+              0,
+              0
+            ],
+            "generation": 7,
+            "group_id": "grp_ee4b52b3bbdd8b9b84db62c4",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_4f8008e78e3af865c804ad67d65b833d"
+          },
+          "origin_calls_so_far": 21
+        },
+        {
+          "answers": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              1,
+              0,
+              1
+            ],
+            "generation": 8,
+            "group_id": "grp_5166ee3081cc384b07024a8c",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_0629c914531436cfcb01e4a96ec928af"
+          },
+          "origin_calls_so_far": 24
+        },
+        {
+          "answers": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              1,
+              1,
+              0
+            ],
+            "generation": 9,
+            "group_id": "grp_1d81bd77cbaa924b87048ac6",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_2b1a35b7145c1a516e04e584b36a9a9f"
+          },
+          "origin_calls_so_far": 27
+        },
+        {
+          "answers": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              1,
+              1,
+              1
+            ],
+            "generation": 10,
+            "group_id": "grp_e85e1f34c92c61bc7a129d8a",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_414fea204f8c85156d361bf1d7eb81f4"
+          },
+          "origin_calls_so_far": 30
+        },
+        {
+          "answers": {
+            "A": "DENY",
+            "B": "DENY",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "DENY",
+            "B": "DENY",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              0,
+              0,
+              0
+            ],
+            "generation": 11,
+            "group_id": "grp_9d93c4b56b542e053f7f2dbc",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_3ec064d8cef133d847e505d52e1ce23a"
+          },
+          "origin_calls_so_far": 33
+        },
+        {
+          "answers": {
+            "A": "DENY",
+            "B": "DENY",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "DENY",
+            "B": "DENY",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              0,
+              0,
+              1
+            ],
+            "generation": 12,
+            "group_id": "grp_df68141984bbcf1178e66a19",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_2889302bf9ca28cb165b9ecb81e71983"
+          },
+          "origin_calls_so_far": 36
+        },
+        {
+          "answers": {
+            "A": "DENY",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "DENY",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              0,
+              1,
+              0
+            ],
+            "generation": 13,
+            "group_id": "grp_2c7b8cbc042ec63d2ab5eef7",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_8a8e997867f63fef63e3973dc4eec26d"
+          },
+          "origin_calls_so_far": 39
+        },
+        {
+          "answers": {
+            "A": "DENY",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "DENY",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              0,
+              1,
+              1
+            ],
+            "generation": 14,
+            "group_id": "grp_dbcb711f678b8f22fe8cf81c",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_32b5cdc19774f093a2fbcd66606ce62a"
+          },
+          "origin_calls_so_far": 42
+        },
+        {
+          "answers": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              1,
+              0,
+              0
+            ],
+            "generation": 15,
+            "group_id": "grp_ee4b52b3bbdd8b9b84db62c4",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_9142b555fd7d3157d1f2efa49e33da8a"
+          },
+          "origin_calls_so_far": 45
+        },
+        {
+          "answers": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              1,
+              0,
+              1
+            ],
+            "generation": 16,
+            "group_id": "grp_5166ee3081cc384b07024a8c",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_802d256966411d23d894a510f5e77287"
+          },
+          "origin_calls_so_far": 48
+        },
+        {
+          "answers": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              1,
+              1,
+              0
+            ],
+            "generation": 17,
+            "group_id": "grp_1d81bd77cbaa924b87048ac6",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_5b07e3ad8128e9939e0bef907843f985"
+          },
+          "origin_calls_so_far": 51
+        },
+        {
+          "answers": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              1,
+              1,
+              1
+            ],
+            "generation": 18,
+            "group_id": "grp_e85e1f34c92c61bc7a129d8a",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_599cb242b976bcb58f6cd69413bf8c98"
+          },
+          "origin_calls_so_far": 54
+        },
+        {
+          "answers": {
+            "A": "DENY",
+            "B": "DENY",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "DENY",
+            "B": "DENY",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              0,
+              0,
+              0
+            ],
+            "generation": 19,
+            "group_id": "grp_9d93c4b56b542e053f7f2dbc",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_edee2a381e143483b5067f84941e3cb6"
+          },
+          "origin_calls_so_far": 57
+        },
+        {
+          "answers": {
+            "A": "DENY",
+            "B": "DENY",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "DENY",
+            "B": "DENY",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              0,
+              0,
+              1
+            ],
+            "generation": 20,
+            "group_id": "grp_df68141984bbcf1178e66a19",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_3cd146148818d83375fd949eee8bbbfc"
+          },
+          "origin_calls_so_far": 60
+        },
+        {
+          "answers": {
+            "A": "DENY",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "DENY",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              0,
+              1,
+              0
+            ],
+            "generation": 21,
+            "group_id": "grp_2c7b8cbc042ec63d2ab5eef7",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_19a1ffa58a69ee1ee88344f757f32fd9"
+          },
+          "origin_calls_so_far": 63
+        },
+        {
+          "answers": {
+            "A": "DENY",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "DENY",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              0,
+              1,
+              1
+            ],
+            "generation": 22,
+            "group_id": "grp_dbcb711f678b8f22fe8cf81c",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_9ffe0e5795a3805d5fa6f9dde99efd16"
+          },
+          "origin_calls_so_far": 66
+        },
+        {
+          "answers": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              1,
+              0,
+              0
+            ],
+            "generation": 23,
+            "group_id": "grp_ee4b52b3bbdd8b9b84db62c4",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_dbc3cb0b619b7bb92eead138de02ea36"
+          },
+          "origin_calls_so_far": 69
+        },
+        {
+          "answers": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              1,
+              0,
+              1
+            ],
+            "generation": 24,
+            "group_id": "grp_5166ee3081cc384b07024a8c",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_fe59d80035ef0a72c50629cbc4c77316"
+          },
+          "origin_calls_so_far": 72
+        },
+        {
+          "answers": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              1,
+              1,
+              0
+            ],
+            "generation": 25,
+            "group_id": "grp_1d81bd77cbaa924b87048ac6",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_3746eb911997acd0703beb496f04dfe7"
+          },
+          "origin_calls_so_far": 75
+        },
+        {
+          "answers": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              1,
+              1,
+              1
+            ],
+            "generation": 26,
+            "group_id": "grp_e85e1f34c92c61bc7a129d8a",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_1ba6f01bd30cc2c5ac0dab33d78f05b2"
+          },
+          "origin_calls_so_far": 78
+        }
+      ],
+      "original_receipt_sha256": "e53a46e649a91f62342d16851f0e33ea178817ab8c0a8b0fc3242746b1fecef9",
+      "receiver_deliveries": 1,
+      "total": {
+        "context": 3,
+        "normalize": 3,
+        "origin": 81,
+        "prepare": 3
+      },
+      "transaction": "ORIGINAL"
+    },
+    {
+      "arm": "memo",
+      "case": "F01",
+      "final_read": {
+        "origin": 3
+      },
+      "final_receipt_sha256": "e53a46e649a91f62342d16851f0e33ea178817ab8c0a8b0fc3242746b1fecef9",
+      "group_checks": {
+        "origin": 18
+      },
+      "independent_reference_calls_excluded": {
+        "context": 72,
+        "normalize": 72,
+        "origin": 72,
+        "prepare": 72
+      },
+      "initial_and_diagnosis": {
+        "context": 3,
+        "normalize": 3,
+        "origin": 6,
+        "prepare": 3
+      },
+      "observations": [
+        {
+          "answers": {
+            "A": "DENY",
+            "B": "DENY",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "DENY",
+            "B": "DENY",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              0,
+              0,
+              0
+            ],
+            "generation": 3,
+            "group_id": "grp_9d93c4b56b542e053f7f2dbc",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_95a3821f06a23e686057cb7ec54d1df8"
+          },
+          "origin_calls_so_far": 6
+        },
+        {
+          "answers": {
+            "A": "DENY",
+            "B": "DENY",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "DENY",
+            "B": "DENY",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              0,
+              0,
+              1
+            ],
+            "generation": 4,
+            "group_id": "grp_df68141984bbcf1178e66a19",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_163a46bb048a04276128ee234659e160"
+          },
+          "origin_calls_so_far": 9
+        },
+        {
+          "answers": {
+            "A": "DENY",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "DENY",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              0,
+              1,
+              0
+            ],
+            "generation": 5,
+            "group_id": "grp_2c7b8cbc042ec63d2ab5eef7",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_1fb541ad421a6e872ccbd52befd566f9"
+          },
+          "origin_calls_so_far": 12
+        },
+        {
+          "answers": {
+            "A": "DENY",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "DENY",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              0,
+              1,
+              1
+            ],
+            "generation": 6,
+            "group_id": "grp_dbcb711f678b8f22fe8cf81c",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_dd72a2b1e015e7de11bf63ec3a5ae309"
+          },
+          "origin_calls_so_far": 15
+        },
+        {
+          "answers": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              1,
+              0,
+              0
+            ],
+            "generation": 7,
+            "group_id": "grp_ee4b52b3bbdd8b9b84db62c4",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_4f8008e78e3af865c804ad67d65b833d"
+          },
+          "origin_calls_so_far": 18
+        },
+        {
+          "answers": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              1,
+              0,
+              1
+            ],
+            "generation": 8,
+            "group_id": "grp_5166ee3081cc384b07024a8c",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_0629c914531436cfcb01e4a96ec928af"
+          },
+          "origin_calls_so_far": 21
+        },
+        {
+          "answers": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              1,
+              1,
+              0
+            ],
+            "generation": 9,
+            "group_id": "grp_1d81bd77cbaa924b87048ac6",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_2b1a35b7145c1a516e04e584b36a9a9f"
+          },
+          "origin_calls_so_far": 24
+        },
+        {
+          "answers": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              1,
+              1,
+              1
+            ],
+            "generation": 10,
+            "group_id": "grp_e85e1f34c92c61bc7a129d8a",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_414fea204f8c85156d361bf1d7eb81f4"
+          },
+          "origin_calls_so_far": 24
+        },
+        {
+          "answers": {
+            "A": "DENY",
+            "B": "DENY",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "DENY",
+            "B": "DENY",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              0,
+              0,
+              0
+            ],
+            "generation": 11,
+            "group_id": "grp_9d93c4b56b542e053f7f2dbc",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_3ec064d8cef133d847e505d52e1ce23a"
+          },
+          "origin_calls_so_far": 24
+        },
+        {
+          "answers": {
+            "A": "DENY",
+            "B": "DENY",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "DENY",
+            "B": "DENY",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              0,
+              0,
+              1
+            ],
+            "generation": 12,
+            "group_id": "grp_df68141984bbcf1178e66a19",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_2889302bf9ca28cb165b9ecb81e71983"
+          },
+          "origin_calls_so_far": 24
+        },
+        {
+          "answers": {
+            "A": "DENY",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "DENY",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              0,
+              1,
+              0
+            ],
+            "generation": 13,
+            "group_id": "grp_2c7b8cbc042ec63d2ab5eef7",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_8a8e997867f63fef63e3973dc4eec26d"
+          },
+          "origin_calls_so_far": 24
+        },
+        {
+          "answers": {
+            "A": "DENY",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "DENY",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              0,
+              1,
+              1
+            ],
+            "generation": 14,
+            "group_id": "grp_dbcb711f678b8f22fe8cf81c",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_32b5cdc19774f093a2fbcd66606ce62a"
+          },
+          "origin_calls_so_far": 24
+        },
+        {
+          "answers": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              1,
+              0,
+              0
+            ],
+            "generation": 15,
+            "group_id": "grp_ee4b52b3bbdd8b9b84db62c4",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_9142b555fd7d3157d1f2efa49e33da8a"
+          },
+          "origin_calls_so_far": 24
+        },
+        {
+          "answers": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              1,
+              0,
+              1
+            ],
+            "generation": 16,
+            "group_id": "grp_5166ee3081cc384b07024a8c",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_802d256966411d23d894a510f5e77287"
+          },
+          "origin_calls_so_far": 24
+        },
+        {
+          "answers": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              1,
+              1,
+              0
+            ],
+            "generation": 17,
+            "group_id": "grp_1d81bd77cbaa924b87048ac6",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_5b07e3ad8128e9939e0bef907843f985"
+          },
+          "origin_calls_so_far": 24
+        },
+        {
+          "answers": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              1,
+              1,
+              1
+            ],
+            "generation": 18,
+            "group_id": "grp_e85e1f34c92c61bc7a129d8a",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_599cb242b976bcb58f6cd69413bf8c98"
+          },
+          "origin_calls_so_far": 24
+        },
+        {
+          "answers": {
+            "A": "DENY",
+            "B": "DENY",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "DENY",
+            "B": "DENY",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              0,
+              0,
+              0
+            ],
+            "generation": 19,
+            "group_id": "grp_9d93c4b56b542e053f7f2dbc",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_edee2a381e143483b5067f84941e3cb6"
+          },
+          "origin_calls_so_far": 24
+        },
+        {
+          "answers": {
+            "A": "DENY",
+            "B": "DENY",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "DENY",
+            "B": "DENY",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              0,
+              0,
+              1
+            ],
+            "generation": 20,
+            "group_id": "grp_df68141984bbcf1178e66a19",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_3cd146148818d83375fd949eee8bbbfc"
+          },
+          "origin_calls_so_far": 24
+        },
+        {
+          "answers": {
+            "A": "DENY",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "DENY",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              0,
+              1,
+              0
+            ],
+            "generation": 21,
+            "group_id": "grp_2c7b8cbc042ec63d2ab5eef7",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_19a1ffa58a69ee1ee88344f757f32fd9"
+          },
+          "origin_calls_so_far": 24
+        },
+        {
+          "answers": {
+            "A": "DENY",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "DENY",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              0,
+              1,
+              1
+            ],
+            "generation": 22,
+            "group_id": "grp_dbcb711f678b8f22fe8cf81c",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_9ffe0e5795a3805d5fa6f9dde99efd16"
+          },
+          "origin_calls_so_far": 24
+        },
+        {
+          "answers": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              1,
+              0,
+              0
+            ],
+            "generation": 23,
+            "group_id": "grp_ee4b52b3bbdd8b9b84db62c4",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_dbc3cb0b619b7bb92eead138de02ea36"
+          },
+          "origin_calls_so_far": 24
+        },
+        {
+          "answers": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              1,
+              0,
+              1
+            ],
+            "generation": 24,
+            "group_id": "grp_5166ee3081cc384b07024a8c",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_fe59d80035ef0a72c50629cbc4c77316"
+          },
+          "origin_calls_so_far": 24
+        },
+        {
+          "answers": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              1,
+              1,
+              0
+            ],
+            "generation": 25,
+            "group_id": "grp_1d81bd77cbaa924b87048ac6",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_3746eb911997acd0703beb496f04dfe7"
+          },
+          "origin_calls_so_far": 24
+        },
+        {
+          "answers": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "full_path_reference": {
+            "A": "ALLOW",
+            "B": "ALLOW",
+            "C": "ALLOW"
+          },
+          "group": {
+            "features": [
+              1,
+              1,
+              1
+            ],
+            "generation": 26,
+            "group_id": "grp_e85e1f34c92c61bc7a129d8a",
+            "members": 3,
+            "q": 2,
+            "relation": "rel_1ba6f01bd30cc2c5ac0dab33d78f05b2"
+          },
+          "origin_calls_so_far": 24
+        }
+      ],
+      "original_receipt_sha256": "e53a46e649a91f62342d16851f0e33ea178817ab8c0a8b0fc3242746b1fecef9",
+      "receiver_deliveries": 1,
+      "total": {
+        "context": 3,
+        "normalize": 3,
+        "origin": 27,
+        "prepare": 3
+      },
+      "transaction": "ORIGINAL"
+    }
+  ]
+}

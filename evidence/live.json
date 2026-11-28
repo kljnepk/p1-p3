@@ -1,0 +1,52 @@
+{
+  "capacity_and_policy_change": {
+    "p1_p3": {
+      "final_receiver_units": 2,
+      "first_delivery": 2,
+      "newly_delivered_after_change": 0,
+      "order_after_change": {
+        "allow_new_delivery": false,
+        "cached_or_computed": "ALLOW",
+        "current_answer": "DENY",
+        "verified": false
+      },
+      "original_receipt_replayed": true,
+      "replanned_quantity": 1,
+      "stale_plan": "STALE_GENERATION"
+    },
+    "version_and_receipt": {
+      "current_answer": "DENY",
+      "final_receiver_units": 2,
+      "first_delivery": 2,
+      "newly_delivered_after_change": 0,
+      "original_receipt_replayed": true,
+      "replanned_quantity": 1,
+      "stale_plan": "STALE_GENERATION"
+    }
+  },
+  "capacity_change_only": {
+    "p1_p3": {
+      "final_receiver_units": 3,
+      "first_delivery": 2,
+      "newly_delivered_after_change": 1,
+      "order_after_change": {
+        "allow_new_delivery": true,
+        "cached_or_computed": "ALLOW",
+        "current_answer": "ALLOW",
+        "verified": true
+      },
+      "original_receipt_replayed": true,
+      "replanned_quantity": 1,
+      "stale_plan": "STALE_GENERATION"
+    },
+    "version_and_receipt": {
+      "current_answer": "ALLOW",
+      "final_receiver_units": 3,
+      "first_delivery": 2,
+      "newly_delivered_after_change": 1,
+      "original_receipt_replayed": true,
+      "replanned_quantity": 1,
+      "stale_plan": "STALE_GENERATION"
+    }
+  }
+}

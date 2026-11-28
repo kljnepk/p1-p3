@@ -1,0 +1,17 @@
+{
+  "name": "Group change, diagnosis and recovery of the original transaction",
+  "design": "Exhaustive finite design. Freeze before running the comparison.",
+  "feature_order": ["chilled", "weighed", "scanned"],
+  "origin": "A deterministic uninstrumented policy over three publicly mutable capabilities of the current receiving group. The implementation truth table is supplied only to the service and the independent scorer.",
+  "family": "Any nonempty conjunction or disjunction of the three positive capabilities, deduplicated, plus always allow for enabled groups. Both learners are given the same family. Eight states with the group enabled are admissible.",
+  "cases": "All eleven nonconstant in-family functions paired by a fixed rotation with a second nonconstant rule and one stationary approval. Two additional rules outside the family and a no-change control.",
+  "unit": "One transaction with three independent approval services, for each case and strategy. Swap physical receiver members, keep requested and planned batch at two in each new generation.",
+  "interruption": "Source exported, destination committed delivery, reply unavailable to coordinator at OUTBOX. Kill and restart the three P3 workers. Retain original ID, original plan and bundle digest.",
+  "policy_inputs": "Observe the actual group at old state 111 and after substitution at 000. No ground-truth labels are given to the learners. A held transaction sees a fixed partial restoration from the six mixed states; if still held, restore 111.",
+  "arms": ["p1", "binary", "enumerate", "live"],
+  "diagnostic_checks": "Identify which approvals changed and the complete inclusion-minimal sets of removed capabilities sufficient to invalidate each. Check against an independent table only after decisions. For a fit claimed within the family, both model-based learners execute fresh validation queries on the same eight points.",
+  "measurements": ["policy origin calls", "three upstream HTTP stages", "correct hold and recovery", "same transaction ID", "receipt and cargo equality", "receiver delivery event count"],
+  "controls": ["unannounced policy change before or after recovery", "live recheck before recovery", "changed generation with no receiver receipt", "stale group evidence with the same two-unit limit"],
+  "boundary": "Cooperative single-host emulator. Ordering trials serialize a policy update and recovery using one local lock. No assertion of distributed atomicity or speed.",
+  "success_rule": "Functional success and any cost advantage must be reported independently. Compare P1 against an active learner with the same information, an exhaustive table and direct policy reads. Count learning and validation as real work."
+}
