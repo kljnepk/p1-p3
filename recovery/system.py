@@ -10,6 +10,7 @@ import threading
 import components
 from demo import model
 from p3_cluster import Cluster
+from p3_types import Refusal
 from .domain import ALLOW, FIELDS, OWNERS, OLD
 
 
@@ -35,10 +36,12 @@ def open_cluster(root, stack):
     return stack.enter_context(Cluster(root/"p3", source, target)), target
 
 
-def group_from(plan):
+def group_from(plan, *, required=True):
     group = plan["target"]
     masks = group["masks"]
     if len(masks) != 1 or "line" not in masks[0] or plan["q"] != 2 or group["members"] != 3:
+        if not required:
+            return None
         raise AssertionError("The live P3 plan did not expose the fixed batch/group contract")
     return {"relation": plan["relation_id"], "group_id": group["group_id"],
             "generation": group["generation"], "members": group["members"], "q": plan["q"],
@@ -92,11 +95,22 @@ class Gate:
         self.diagnosis = {}
         self.recover_calls = 0
 
+    def _current_group(self):
+        try:
+            plan = self.c.plan(2)
+        except Refusal as exc:
+            if exc.code in {"NO_CAPACITY", "NO_SAFE_NONUNIQUE_GROUPS"}:
+                return None
+            raise
+        return group_from(plan, required=False)
+
     def audit_group_change(self):
-        """Poll the public P3 plan and audit the old approvals on the first observed change."""
+        """Audit on the first observed change that meets the original group contract."""
         if self.diagnosis:
             return None
-        current = group_from(self.c.plan(2))
+        current = self._current_group()
+        if current is None:
+            return None
         old = self.ticket["old_group"]
         # The delivery itself reduces capacity and can change the relation digest.
         # A membership incident is signalled by the receiver group or generation.
@@ -138,7 +152,9 @@ class Gate:
                     or (proposal["txn_id"], proposal["original_relation"], proposal["bundle"])
                     != (t["txn_id"], t["old_relation"], t["bundle"]) or set(proposal["answers"]) != set(OWNERS)):
                 return {"decision":"STALE_EVIDENCE"}
-            current = group_from(self.c.plan(2))
+            current = self._current_group()
+            if current is None:
+                return {"decision": "HOLD", "reason": "NO_QUALIFYING_PLAN"}
             if proposal["group"] != current:
                 return {"decision":"STALE_GROUP"}
             predicted = all(v[0] == ALLOW for v in proposal["answers"].values())
