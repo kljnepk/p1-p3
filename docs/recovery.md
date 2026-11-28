@@ -31,6 +31,7 @@ Both hypothesis-based methods received the same family and the same checkpoint a
 | --- | --- |
 | Lost acknowledgment after a durable delivery | The original transaction closed with its original receipt. The receiver recorded one delivery. |
 | No durable receipt before reconfiguration | P3 aborted the original transaction. All 12 loads remained at the source. |
+| Receiver has room for fewer than two units | The transfer stays open with its original receipt. After capacity returns, the gate requires a current group and checks its approvals before settlement. |
 | Obsolete group generation with identical capabilities and quantity | The gate rejected the stale evidence. |
 | Silent revocation before settlement | P1 and binary search both settled incorrectly from cached approval. A synchronized live check held the transaction. |
 | Revocation after settlement | Each method retained the completed transaction and its receipt. |
@@ -48,7 +49,7 @@ The gate checks the transaction identifier, original relation, bundle digest, ap
 python3 -B -m recovery verify
 ```
 
-This runs seven existing checks and re-executes the main panel (56 regular transfers and 10 control runs), the repeated evaluations (five methods) and the two-transfer experiment (two methods). It compares each of the three resulting JSON files byte for byte and recomputes the summary. To save an individual run, use a new output path, for example `python3 -B -m recovery.two_transfers --output two-transfers.json`.
+This runs the regression tests and re-executes the main panel (56 regular transfers and 10 control runs), the repeated evaluations (five methods) and the two-transfer experiment (two methods). It compares each of the three resulting JSON files byte for byte and recomputes the summary. To save an individual run, use a new output path, for example `python3 -B -m recovery.two_transfers --output two-transfers.json`.
 
 The P1 controller is bundled from the public revision used in the experiment. P3 uses the R009 reference implementation. [P1 source revision](https://github.com/kljnepk/p1-reuse-controller/tree/b9a36c8202a0dcbe15980ff1625d87bc127944e7/p1) · [Bundled P3 source](../components/p3/p3_cluster.py)
 
