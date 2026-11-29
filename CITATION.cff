@@ -5,7 +5,10 @@ type: software
 authors:
   - family-names: "Wyszyński"
     given-names: "Piotr"
+    orcid: "https://orcid.org/0009-0002-5311-5488"
 version: "0.1.0"
+repository-code: "https://github.com/kljnepk/p1-p3"
+license: "PolyForm-Noncommercial-1.0.0"
 keywords:
   - checkpoint validation
   - distributed simulation
