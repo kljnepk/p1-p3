@@ -31,7 +31,7 @@ Run `python3 -B -m recovery verify` to reproduce the data. [Earlier transfer exp
 
 ## Provenance
 
-Piotr Wyszyński developed the component methods described in Polish patent applications P.457011 (P1) and P.457188 (P3). The integration demonstrator was prepared with AI assistance. [P1 Reuse Controller](https://github.com/kljnepk/p1-reuse-controller) · [P3 Group Transfer](https://github.com/kljnepk/p3-group-transfer) · [Citation](CITATION.cff)
+Piotr Wyszyński developed the component methods described in Polish patent applications P.457011 (P1) and P.457188 (P3). [P1 Reuse Controller](https://github.com/kljnepk/p1-reuse-controller) · [P3 Group Transfer](https://github.com/kljnepk/p3-group-transfer) · [Citation](CITATION.cff)
 
 ## License
 
