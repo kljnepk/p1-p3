@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this implementation in your research, please cite the software."
+message: "If you use this implementation in your research, please cite the software. For archived releases, use the citation and license shipped with that release."
 title: "P1 + P3"
 type: software
 authors:
@@ -8,7 +8,7 @@ authors:
     orcid: "https://orcid.org/0009-0002-5311-5488"
 version: "0.1.1"
 repository-code: "https://github.com/kljnepk/p1-p3"
-license: "PolyForm-Noncommercial-1.0.0"
+license-url: "https://github.com/kljnepk/p1-p3/blob/main/LICENSE"
 keywords:
   - checkpoint validation
   - distributed simulation

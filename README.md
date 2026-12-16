@@ -35,8 +35,8 @@ Piotr Wyszyński developed the component methods described in Polish patent appl
 
 ## License
 
-[PolyForm Noncommercial 1.0.0](LICENSE). Commercial use outside these terms requires a separate agreement.
+The covered software is free for noncommercial use under the [software license](LICENSE). Commercial use requires a separate paid agreement negotiated and signed with Piotr Wyszyński in advance. The software license grants no patent rights. Earlier distributions retain their original terms.
 
 ## Contact
 
-If you’d like to collaborate on P1 + P3, [open an issue in this repository](https://github.com/kljnepk/p1-p3/issues/new).
+For licensing or collaboration, [open an issue in this repository](https://github.com/kljnepk/p1-p3/issues/new). Keep confidential details out of public issues.
