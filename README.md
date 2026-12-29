@@ -2,6 +2,8 @@
 
 A receiving model has recorded a delivery, but the coordinator missed its acknowledgment. While the transaction is still open, the receiving group changes. P1 tests which group capabilities each earlier approval requires. P3 uses the original receipt to settle the corresponding transfer without delivering the load twice.
 
+This experiment uses the [bundled P1 demonstrator and P3 R009](docs/recovery.md). The measurements refer to those component revisions.
+
 ## Run the two-transfer example
 
 From the repository root, use Python 3.12 or 3.13. The local services use the standard library.
@@ -35,8 +37,10 @@ Piotr Wyszyński developed the component methods described in Polish patent appl
 
 ## License
 
-The covered software is free for noncommercial use under the [software license](LICENSE). Commercial use requires a separate paid agreement negotiated and signed with Piotr Wyszyński in advance. The software license grants no patent rights. Earlier distributions retain their original terms.
+**This checkout.** The covered software is free for noncommercial use under the [software license](LICENSE). Commercial use requires a separate paid agreement negotiated and signed with Piotr Wyszyński in advance. The software license grants no patent rights.
+
+**Archived experiments.** [v0.1.1](https://github.com/kljnepk/p1-p3/blob/v0.1.1/LICENSE) and [v0.1.0](https://github.com/kljnepk/p1-p3/blob/v0.1.0/LICENSE) retain PolyForm Noncommercial 1.0.0, including its patent license provision.
 
 ## Contact
 
-For licensing or collaboration, [open an issue in this repository](https://github.com/kljnepk/p1-p3/issues/new). Keep confidential details out of public issues.
+For licensing or collaboration, email [kolejnaepoka@proton.me](mailto:kolejnaepoka@proton.me) with a non-confidential example. Use [issues](https://github.com/kljnepk/p1-p3/issues/new) for public technical questions.
