@@ -6,6 +6,7 @@ authors:
   - family-names: "Wyszyński"
     given-names: "Piotr"
     orcid: "https://orcid.org/0009-0002-5311-5488"
+version: "0.2.0"
 repository-code: "https://github.com/kljnepk/p1-p3"
 license-url: "https://github.com/kljnepk/p1-p3/blob/main/LICENSE"
 keywords:

@@ -33,13 +33,17 @@ Counts include initialization, diagnosis and follow-up. A separate test exposed 
 
 Run `python3 -B -m recovery verify` to reproduce the data. [Earlier transfer experiments](docs/experiments.md) · [Related work](docs/related-work.md)
 
+## Before the first delivery
+
+What if the source goes offline before the receiver knows which option it needs? In a [separate simulation](docs/offline-admission.md), one bit let the receiver decide all four cases for a newly available option. Run `python3 -B -m recovery.offline_admission` to compare six ways of recording the source's choice across 2,015 decisions.
+
 ## Provenance
 
 Piotr Wyszyński developed the component methods described in Polish patent applications P.457011 (P1) and P.457188 (P3). [P1 Reuse Controller](https://github.com/kljnepk/p1-reuse-controller) · [P3 Group Transfer](https://github.com/kljnepk/p3-group-transfer) · [Citation](CITATION.cff)
 
 ## License
 
-**This checkout.** The covered software is free for noncommercial use under the [software license](LICENSE). Commercial use requires a separate paid agreement negotiated and signed with Piotr Wyszyński in advance. The software license grants no patent rights.
+**This checkout.** The covered software is free for noncommercial use under the [software license](LICENSE). Commercial use requires a separate paid agreement negotiated and signed with Piotr Wyszyński in advance. The software license grants no patent rights. The [offline admission note and its two data files](docs/offline-admission.md#reusing-this-experiment) use the same noncommercial terms.
 
 **Archived experiments.** [v0.1.1](https://github.com/kljnepk/p1-p3/blob/v0.1.1/LICENSE) and [v0.1.0](https://github.com/kljnepk/p1-p3/blob/v0.1.0/LICENSE) retain PolyForm Noncommercial 1.0.0, including its patent license provision.
 
