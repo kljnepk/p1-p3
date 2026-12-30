@@ -1,6 +1,8 @@
 # P1 + P3
 
-A receiving model has recorded a delivery, but the coordinator missed its acknowledgment. While the transaction is still open, the receiving group changes. P1 tests which group capabilities each earlier approval requires. P3 uses the original receipt to settle the corresponding transfer without delivering the load twice.
+The receiver has already recorded a delivery. The reply never reaches the coordinator. By the time the system restarts, the receiver has lost a capability the shipment needs. Can the coordinator finish the transfer without delivering twice?
+
+In the simulation, one transfer needs cooling and the other needs scanning. P1 checks which approvals still hold. P3 uses the receipts already on file. Restoring cooling lets the first transfer finish while the second waits for scanning.
 
 This experiment uses the [bundled P1 demonstrator and P3 R009](docs/recovery.md). The measurements refer to those component revisions.
 
@@ -12,13 +14,13 @@ From the repository root, use Python 3.12 or 3.13. The local services use the st
 python3 -B -m recovery
 ```
 
-Two transfers are waiting. Restoring cooling releases the first. The second waits for scanning. Applying either decision to the other transfer is rejected. The receiver ends with its two original receipts and four distinct loads. [Recorded run](evidence/recovery/two.json)
+The example also tries to apply each decision to the wrong transfer. P3 rejects both attempts. The receiver ends with the original two receipts and four distinct loads. [Recorded run](evidence/recovery/two.json)
 
 ![Two pending transfers after a restart. Cooling lets LEFT settle while RIGHT waits. Scanning then lets RIGHT settle. The receiver keeps two original delivery receipts.](figures/two-transfers.png)
 
 ## What did the comparison show?
 
-All four methods used P3 for recovery. Each made 35 correct hold-or-settle decisions in 14 scenarios. The diagnostic methods also tried to identify which changes caused an approval to lapse.
+All four methods used P3 for recovery. Each made 35 correct hold-or-settle decisions in 14 scenarios. The diagnostic methods also tried to identify which changes caused an approval to lapse. With just eight possible states, checking all eight explained every change and took fewer calls than P1.
 
 | Method | Changed approvals fully explained | Decision-service calls |
 | --- | ---: | ---: |
